@@ -1,0 +1,8 @@
+{
+  "name": "Dr. Gupta's Dental Clinic",
+  "description": "Multi-page PHP & MySQL dental clinic website for Dr. Gupta's Dental Clinic in Kalindipuram, Prayagraj, with interactive 3D tooth visual, appointment enquiry system, and secure admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

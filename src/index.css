@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "../assets/css/style.css";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Ensure scroll-reveal elements are immediately visible inside interactive preview */
+[data-reveal] {
+    opacity: 1;
+    transform: none;
+}
